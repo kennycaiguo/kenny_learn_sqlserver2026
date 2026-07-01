@@ -1,0 +1,2 @@
+# kenny_learn_sqlserver2026
+学习sqlserver
